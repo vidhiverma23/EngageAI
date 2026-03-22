@@ -4,7 +4,7 @@ EngageAI is a premium, full-stack SaaS platform designed to help sales teams man
 
 The application utilizes a beautiful dark-mode glassmorphism design system on the frontend and a scalable, secure Node.js architecture on the backend.
 
-![EngageAI Dashboard](https://client-chi-wine.vercel.app/favicon.ico)
+
 
 ## 🚀 Live Demo
 
